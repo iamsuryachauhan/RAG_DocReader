@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="RAG_BAL/RAG_BAL.csproj" Id="6a32af55-bed8-4501-8d32-1638adaffc47" />
   <Project Path="RAG_DocReader/RAG_DocReader.csproj" />
 </Solution>
