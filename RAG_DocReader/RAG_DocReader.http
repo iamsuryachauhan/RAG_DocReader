@@ -1,0 +1,6 @@
+@RAG_DocReader_HostAddress = http://localhost:5160
+
+GET {{RAG_DocReader_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
